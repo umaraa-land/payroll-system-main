@@ -13,3 +13,5 @@ if not exist "venv\" (
 
 echo Starting Payroll Calculator...
 streamlit run payroll_app.py
+
+pause
